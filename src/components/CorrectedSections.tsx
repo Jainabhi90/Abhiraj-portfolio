@@ -130,6 +130,9 @@ export function WorkList() {
             <span className="floating-label mono">EXPLORE ↗</span>
           </div>
         </div>
+        <Link className="text-link" href="/projects">
+          All case studies →
+        </Link>
       </div>
     </section>
   );
