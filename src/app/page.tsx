@@ -2,6 +2,7 @@ import { Hero, WhoAmI, Experience, OnlinePresence, Contact, Marquee } from "@/co
 import { WorkList, TechStack } from "@/components/CorrectedSections";
 import { WhatIDo, Orbit, Journey, SectionCurve } from "@/components/Motion";
 import { profile } from "@/content/portfolio";
+export const metadata = {twitter:{card:'summary_large_image',images:['/social.png'],title:'Abhiraj Jain | Software Engineer & Co-Founder',description:'Building real products from idea to production.'}};
 const siteLd={'@context':'https://schema.org','@type':'WebSite',name:profile.name,url:profile.site,publisher:{'@id':profile.site+'/#person'}};
 export default function Home() {
   return (
