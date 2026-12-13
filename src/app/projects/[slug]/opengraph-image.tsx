@@ -14,7 +14,7 @@ export default async function OpengraphImage({params}:{params:Promise<{slug:stri
     <div style={{width:'100%',height:'100%',display:'flex',flexDirection:'column',justifyContent:'space-between',background:'#f6f5f0',padding:'72px 80px',fontFamily:'sans-serif'}}>
       <div style={{display:'flex',fontSize:22,letterSpacing:6,color:'#217e61'}}>{kind}</div>
       <div style={{display:'flex',flexDirection:'column'}}>
-        <div style={{display:'flex',fontSize:76,fontWeight:700,color:'#0a0a0a'}}><span>{name}</span><span style={{display:'flex',width:13,height:13,background:'#2bcb98',marginLeft:12,marginTop:52}} /></div>
+        <div style={{display:'flex',fontSize:76,fontWeight:700,color:'#0a0a0a'}}><span>{name}</span><span style={{display:'flex',width:14,height:14,background:'#2bcb98',borderRadius:7,marginLeft:12,marginTop:58}} /></div>
         <div style={{display:'flex',fontSize:28,color:'#151b17',marginTop:24,lineHeight:1.35,maxWidth:940}}>{summary}</div>
       </div>
       <div style={{display:'flex',justifyContent:'space-between',fontSize:22,color:'#151b17'}}>
