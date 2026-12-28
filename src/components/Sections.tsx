@@ -20,14 +20,16 @@ export function Hero() {
           <span className="sr-only">
             Building real products from idea to production.
           </span>
-          <ScrambleText text="Building" /> <ScrambleText text="real" />{" "}
-          <ScrambleText text="products" />
-          <br />
-          <ScrambleText text="from" />{" "}
-          <em>
-            <ScrambleText text="idea" />
-          </em>{" "}
-          <ScrambleText text="to" /> <ScrambleText text="production." />
+          <span aria-hidden="true">
+            <ScrambleText text="Building" /> <ScrambleText text="real" />{" "}
+            <ScrambleText text="products" />
+            <br />
+            <ScrambleText text="from" />{" "}
+            <em>
+              <ScrambleText text="idea" />
+            </em>{" "}
+            <ScrambleText text="to" /> <ScrambleText text="production." />
+          </span>
         </p>
         <div className="hero-side mono">
           <ScrambleText text="SOFTWARE ENGINEER" className="hero-role" />
