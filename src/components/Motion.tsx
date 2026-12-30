@@ -856,6 +856,10 @@ export function Journey() {
           className="timeline-kick"
           src="/images/kick/kick-rider.png"
           alt=""
+          width={222}
+          height={377}
+          loading="lazy"
+          decoding="async"
           aria-hidden="true"
         />
         {items.map((item, i) => (
@@ -903,4 +907,4 @@ export function Journey() {
       </div>
     </section>
   );
-              }
+}
