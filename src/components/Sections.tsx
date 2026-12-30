@@ -325,6 +325,8 @@ export function Contact() {
         alt=""
         width={514}
         height={556}
+        loading="lazy"
+        decoding="async"
         aria-hidden="true"
       />
       <div className="contact-bottom">
