@@ -893,7 +893,7 @@ export function Journey() {
           <p>
             JEE Main percentile
             <br />
-            qualified JEE Advanced & BITSAT
+            qualified JEE Advanced
           </p>
         </div>
         <div>
