@@ -114,6 +114,7 @@ export function WhoAmI() {
               alt=""
               width={640}
               height={640}
+              sizes="(max-width: 900px) 300px, 360px"
             />
           </div>
           <span className="mono whoami-visual-label">
