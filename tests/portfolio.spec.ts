@@ -88,6 +88,8 @@ test("responsive layout, cream hero, five works, journey, no excluded content", 
   await expect(achievements).toContainText("150+");
   await expect(achievements).toContainText("91.56");
   await expect(achievements).toContainText("8.95");
+  // He did not qualify JEE Advanced (owner correction, 1 Jan 2027).
+  await expect(achievements).not.toContainText("JEE Advanced");
   await expect(achievements).not.toContainText("97.6%");
   await expect(achievements).not.toContainText("~94%");
   await expect(achievements).not.toContainText("hackathon");
