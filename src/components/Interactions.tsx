@@ -171,6 +171,7 @@ export function Cursor() {
   useEffect(() => {
     if (
       !matchMedia("(pointer:fine)").matches ||
+      !matchMedia("(hover:hover)").matches ||
       matchMedia("(prefers-reduced-motion: reduce)").matches
     )
       return;
@@ -186,10 +187,15 @@ export function Cursor() {
         el.classList.toggle("cursor-link", !!target.closest("a,button"));
       });
     };
+    const hide = () => {
+      el.style.opacity = "0";
+    };
     document.addEventListener("pointermove", move, { passive: true });
+    document.addEventListener("pointerleave", hide);
     return () => {
       cancelAnimationFrame(frame);
       document.removeEventListener("pointermove", move);
+      document.removeEventListener("pointerleave", hide);
     };
   }, []);
   return (
