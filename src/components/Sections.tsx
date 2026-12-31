@@ -299,6 +299,11 @@ export function Marquee() {
   );
 }
 
+const year = new Intl.DateTimeFormat("en-IN", {
+  year: "numeric",
+  timeZone: "Asia/Kolkata",
+}).format(new Date());
+
 export function Contact() {
   return (
     <footer id="contact" className="contact section">
@@ -343,7 +348,7 @@ export function Contact() {
         </a>
       </div>
       <div className="footer-bottom mono">
-        <span>© {new Date().getFullYear()} ABHIRAJ JAIN</span>
+        <span>© {year} ABHIRAJ JAIN</span>
         <div>
           <SocialLinks items={["github", "linkedin", "resume"]} />
         </div>
