@@ -890,11 +890,7 @@ export function Journey() {
         </div>
         <div>
           <strong>91.56</strong>
-          <p>
-            JEE Main percentile
-            <br />
-            qualified JEE Advanced
-          </p>
+          <p>JEE Main percentile</p>
         </div>
         <div>
           <strong>8.95</strong>
