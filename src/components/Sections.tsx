@@ -342,7 +342,7 @@ export function Contact() {
         </a>
       </div>
       <div className="footer-bottom mono">
-        <span>© 2026 ABHIRAJ JAIN</span>
+        <span>© {new Date().getFullYear()} ABHIRAJ JAIN</span>
         <div>
           <SocialLinks items={["github", "linkedin", "resume"]} />
         </div>
